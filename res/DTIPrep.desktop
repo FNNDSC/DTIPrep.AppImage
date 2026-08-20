@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=DTIPrep
+Exec=DTIPrep %F
+Type=Application
+Comment=DWI/DTI Quality Control Tool
+Categories=Science;Biology;MedicalSoftware;Graphics;3DGraphics;
+Icon=dtiprep

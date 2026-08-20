@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+export LD_LIBRARY_PATH="$APPDIR/lib/$LD_LIBRARY_PATH"
+export LIBGL_DRIVERS_PATH="$APPDIR/lib/dri:$LIBGL_DRIVERS_PATH"
+export FONTCONFIG_PATH="$APPDIR/etc/fonts"
+exec "$APPDIR/bin/DTIPrep" "$@"
